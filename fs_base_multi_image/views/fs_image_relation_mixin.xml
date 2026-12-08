@@ -50,8 +50,12 @@
                         <div class="oe_kanban_card oe_kanban_global_click">
                             <a
                                 type="delete"
-                                style="position: absolute; right: 0; padding: 4px; display: inline-block"
-                            >X</a>
+                                class="btn btn-link p-1"
+                                style="position: absolute; right: 0; display: inline-block"
+                                title="Remove"
+                            >
+                                <i class="fa fa-trash-o" />
+                            </a>
                             <div class="o_kanban_image me-1" />
                             <div class="oe_kanban_details">
                                 <div class="o_kanban_record_top mb-0">
